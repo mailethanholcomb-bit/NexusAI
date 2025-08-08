@@ -1,0 +1,44 @@
+public/index.html
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NexusAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-white text-gray-900">
+    <main>
+      <section class="bg-gray-100 py-20 px-4 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">NexusAI</h1>
+        <p class="text-lg md:text-xl max-w-xl mx-auto">
+          Where AI meets business. Empowering students to build, apply, and leverage intelligent systems.
+        </p>
+        <div class="mt-8">
+          <a href="#join" class="inline-block bg-black text-white px-6 py-3 rounded-2xl shadow-md hover:bg-gray-800">Join the Movement</a>
+        </div>
+      </section>
+      <section class="py-16 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-semibold mb-6 text-center">What We Do</h2>
+        <div class="grid md:grid-cols-3 gap-8 text-left">
+          <div>
+            <h3 class="text-xl font-bold mb-2">Phase 1: Acquisition</h3>
+            <p>Cold calling, email outreach, and creative marketing strategies that convert and retain customers.</p>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Phase 2: Automation</h3>
+            <p>Building AI tools and systems to replace repetitive tasks and scale efficiently.</p>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Phase 3: Scaling</h3>
+            <p>Unlocking deal flow, scaling operations, and preparing for business acquisition opportunities.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-gray-900 text-white text-center py-6">
+      <p>&copy; <span id="y"></span> NexusAI @ Georgia State University</p>
+    </footer>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
